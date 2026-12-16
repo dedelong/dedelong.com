@@ -212,3 +212,5 @@ footer {
 @media (max-width: 480px) {
   .navbar .brand.show { display: none; }
 }
+.gallery img.wide { grid-column: span 2; object-position: center 30%; }
+@media (max-width: 520px) { .gallery img.wide { grid-column: auto; height: auto; } }
